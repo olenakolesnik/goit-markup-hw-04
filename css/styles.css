@@ -305,8 +305,11 @@ img {
     align-items: center;
     transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);;
 }
-.team-icon-item:hover .team-icon-link, .team-icon-item:focus .team-icon-link {
+.team-icon-item:hover .team-icon-link {
     background-color: #404bbf;
+}
+.team-icon-link:focus {
+   background-color: #404bbf; 
 }
 
 .team-list-icon-container {
@@ -382,6 +385,7 @@ img {
         line-height: 1.5;
         color: #434455;
         letter-spacing: 0.02em;
+        transition: box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1);
           
 }
 .portfolio-text-caret {
@@ -397,6 +401,7 @@ padding: 40px 32px;
 position: absolute;
 top: 0;
 transform: translateY(100%);
+transition: box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1);
 transition: transform 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 .portfolio-item-cover {
@@ -458,6 +463,9 @@ transition: transform 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
  .social-item:hover .icon-circle, .social-item:focus .icon-circle {
     background-color: #31d0aa;
+}
+.icon-circle:focus {
+   background-color: #31d0aa; 
 }
 
 .icon-circle {
